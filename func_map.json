@@ -1,0 +1,70 @@
+{
+  "moe.pre_fwd": [
+    "inst_pre_0",
+    "inst_pre_1",
+    "inst_pre_2",
+    "inst_pre_3",
+    "inst_pre_4",
+    "inst_pre_5",
+    "inst_pre_6",
+    "inst_pre_7"
+  ],
+  "moe.post_fwd": [
+    "inst_post_0",
+    "inst_post_1",
+    "inst_post_2",
+    "inst_post_3",
+    "inst_post_4",
+    "inst_post_5",
+    "inst_post_6",
+    "inst_post_7"
+  ],
+  "moe.expert_fwd:0": [
+    "inst_exp0_rep0",
+    "inst_exp0_rep1",
+    "inst_exp0_rep2",
+    "inst_exp0_rep3"
+  ],
+  "moe.expert_fwd:1": [
+    "inst_exp1_rep0",
+    "inst_exp1_rep1",
+    "inst_exp1_rep2",
+    "inst_exp1_rep3"
+  ],
+  "moe.expert_fwd:2": [
+    "inst_exp2_rep0",
+    "inst_exp2_rep1",
+    "inst_exp2_rep2",
+    "inst_exp2_rep3"
+  ],
+  "moe.expert_fwd:3": [
+    "inst_exp3_rep0",
+    "inst_exp3_rep1",
+    "inst_exp3_rep2",
+    "inst_exp3_rep3"
+  ],
+  "moe.expert_fwd:4": [
+    "inst_exp4_rep0",
+    "inst_exp4_rep1",
+    "inst_exp4_rep2",
+    "inst_exp4_rep3"
+  ],
+  "moe.expert_fwd:5": [
+    "inst_exp5_rep0",
+    "inst_exp5_rep1",
+    "inst_exp5_rep2",
+    "inst_exp5_rep3"
+  ],
+  "moe.expert_fwd:6": [
+    "inst_exp6_rep0",
+    "inst_exp6_rep1",
+    "inst_exp6_rep2",
+    "inst_exp6_rep3"
+  ],
+  "moe.expert_fwd:7": [
+    "inst_exp7_rep0",
+    "inst_exp7_rep1",
+    "inst_exp7_rep2",
+    "inst_exp7_rep3"
+  ]
+}

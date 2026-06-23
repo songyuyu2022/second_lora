@@ -1,0 +1,35 @@
+# 忽略虚拟环境文件夹
+.venv/
+venv/
+env/
+
+# 忽略本地配置文件
+.env
+
+# 忽略 Python 编译缓存
+__pycache__/
+*.pyc
+
+# 忽略 IDE 配置文件
+.idea/
+
+# 忽略日志和数据文件 (视情况而定)
+metrics.csv
+*.log
+
+# 忽略dataset
+second_point/dataset/
+
+0616.zip
+tools/AzureFunctionsInvocationTraceForTwoWeeksJan2021.txt
+<<<<<<< Updated upstream
+second_point_artifacts/
+
+# 通用：日志、缓存、大压缩包（可选）
+*.zip
+*.log
+*.csv
+*.jsonl
+=======
+second_point_artifacts/
+>>>>>>> Stashed changes
